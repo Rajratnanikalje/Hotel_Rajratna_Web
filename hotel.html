@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HOTEL BOOKING</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{font-family:Arial, sans-serif;}
+
+    .main{
+      width:100%;
+      background-image:url(https://i.pinimg.com/564x/6e/5b/2a/6e5b2ad7c3058431f91c694714c4e5e1.jpg);
+      background-position:center;
+      background-size:cover;
+      height:100vh;
+      color:white;
+    }
+
+    .navbar{
+      width:100%;
+      height:75px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:0 50px;
+      background:rgba(0,0,0,0.5);
+    }
+
+    .logo{color:orangered;font-size:30px;font-weight:bold;}
+
+    .menu ul{display:flex;list-style:none;}
+    .menu ul li{margin:0 20px;}
+    .menu ul li a{
+      text-decoration:none;color:white;font-weight:bold;transition:0.3s;
+    }
+    .menu ul li a:hover{color:orangered;}
+
+    .search{display:flex;}
+    .srch{
+      width:200px;height:40px;padding:10px;
+      border:1px solid orangered;border-right:none;
+      border-radius:5px 0 0 5px;
+    }
+    .btn{
+      width:100px;height:40px;background:orangered;
+      border:none;color:white;font-weight:bold;
+      border-radius:0 5px 5px 0;cursor:pointer;
+    }
+
+.content{
+    width: 1200px;
+    height: auto;
+    margin: auto;
+    color: white;
+    position: relative;
+}
+
+.content .par{
+    padding-left: 20px;
+    padding-bottom: 25px;
+    font-family: Arial;
+    letter-spacing: 1.2px;
+    line-height: 30px;
+}
+
+.content h1{
+    font-family: 'Times New Roman';
+    font-size: 50px;
+    padding-left: 20px;
+    margin-top: 9%;
+    letter-spacing: 2px;
+}
+
+.content .cn{
+    width: 160px;
+    height: 40px;
+    background: orangered;
+    border: none;
+    margin-bottom: 10px;
+    margin-left: 20px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: .4s ease;
+}
+
+.content .cn a{
+    text-decoration: none;
+    color: black;
+    transition: .3s ease;
+}
+
+.cn:hover{
+    background-color: white;
+}
+
+.content span{
+    color: orangered;
+    font-size: 60px;
+}
+    .form{
+    width: 300px;
+    height: 430px;
+    background: linear-gradient(to top, rgba(0,0,0,0.8)50%, rgba(0,0,0,0.8)50%);
+    position: absolute;
+    top: 210px;
+    left: 1040px;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.form h2{
+    width: 240px;
+    height: 40px;
+    font-family: sans-serif;
+    text-align: center;
+    color: orangered;
+    font-size: 22px;
+    background-color: white;
+    border-radius: 10px;
+    margin: 2px;
+    padding: 8px;
+}
+
+.form input{
+    width: 240px;
+    height: 35px;
+    background: transparent;
+    border-bottom: 1px solid orangered;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    color: white;
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin-top: 30px;
+    font-family: sans-serif;
+}
+
+
+.form input:focus{
+    outline: none;
+}
+
+::placeholder{
+    color: white;
+    font-family: Arial;
+}
+
+.btnn{
+    width: 240px;
+    height: 40px;
+    background: orangered;
+    border: none;
+    margin-top: 30px;
+    font-size: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+    transition: 0.4s ease;
+}
+
+.btnn:hover{
+    background: white;
+    color: orangered;
+}
+
+.btnn a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.form .link{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    padding-top: 20px;
+    text-align: center;
+}
+
+
+.form .link a{
+    text-decoration: none;
+    color: orangered;
+}
+
+.liw{
+    padding-top: 15px;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+.icons a{
+    text-decoration: none;
+    color: white;
+}
+
+.icons ion-icon{
+    color: white;
+    font-size: 30px;
+    padding-left: 14px;
+    padding-top: 5px;
+    transition: 0.3s ease;
+}
+
+.icons ion-icon:hover{
+    color: orangered;
+} 
+ </style>
+</head>
+<body>
+  <div class="main">
+    <div class="navbar">
+      <div class="logo">RAJRATNA</div>
+      <div class="menu">
+        <ul>
+          <li><a href="#">HOME</a></li>
+          <li><a href="#">ABOUT</a></li>
+          <li><a href="#">SERVICE</a></li>
+          <li><a href="#">DESIGN</a></li>
+          <li><a href="#">CONTACT</a></li>
+        </ul>
+      </div>
+      <!-- ✅ Search form -->
+      <div class="search">
+        <form action="search.html" method="GET">
+          <input class="srch" type="text" name="query" placeholder="Type to search">
+          <button class="btn" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="content">
+
+        <br><h1><span>Well-Come <br> to <br> HOTEL RAJRATNA <br>EXECUTIVE</span></h1>
+        <p class="par">Step inside, and let your journey sparkle,<br>with warmth, elegance, and timeless memories.</p>
+        <button class="cn"><a href="https://www.bing.com/aclk?ld=e8NnA_ZgLJ7rWfZxJDyH__2TVUCUwJOQMBUeukcMoVzif_FoSL6dMou1RbH4YGL5IRdPlI6Ezz1oFniDsBn4Dn1gGUM48JdU2X4CboKTmqbNBNX4OU78mFJMfMUR5EcHjo8ZV_gcN2G7__8YwQPTySgdyciCv5EJHSIfaR-lR3GcJA_UMf150Yszzfff0DOLHSFrBVxGgBuLYg4OKv6cLAKBI-OEI&u=aHR0cHMlM2ElMmYlMmZ3d3cuYm9va2luZy5jb20lMmZob3RlbCUyZmVzJTJmZXVyb3N0YXJzLWV4ZWN1dGl2ZS5lbi5odG1sJTNmYWlkJTNkMjI3NjM3NyUyNnBhZ2VuYW1lJTNkZXVyb3N0YXJzLWV4ZWN1dGl2ZSUyNmxhYmVsJTNkbXNuLW1rNjBMcHNaR3BWeWdNc3o4dnN3RUEtODA4MTQyNDE0NDIzNjclM2F0aWt3ZC04MDgxNDQ5MTQyNDQwMSUzYWxvYy05MCUzYW5lbyUzYW10YiUzYWxwMTQzOTQ0JTNhZGVjJTNhcXNob3RlbCUyNTIwcmFqcmF0bmElMjUyMGV4ZWN1dGl2ZSUyNnV0bV9jYW1wYWlnbiUzZEhvdGVsJTI1MjAtJTI1MjBTcGFpbiUyNnV0bV9tZWRpdW0lM2RjcGMlMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV90ZXJtJTNkbWs2MExwc1pHcFZ5Z01zejh2c3dFQSUyNm1zY2xraWQlM2RmNjgzMmEwNWRmNzAxMDlkNzQ0NjQzMDE4NDlmN2Y4Yw&rlid=f6832a05df70109d74464301849f7f8c">JOIN US</a></button>
+
+    </div>
+
+    <!-- ✅ Login form -->
+     
+    <div class="form">
+
+      <h2>Login Here</h2>
+
+      <form action="login.html" method="POST">
+        <input type="email" name="email" placeholder="Enter Email Here" required>
+        <input type="password" name="password" placeholder="Enter Password Here" required>
+        <button class="btnn" type="submit">Login</button>
+      </form>
+      
+      <p class="link">Don't have an account?<br>
+      <a href="#">Sign up </a> here</a></p>
+      <p class="liw">Log in with</p>
+     
+      <div class="icons">
+        <a href="https://www.facebook.com/photo/?fbid=617026876423006&set=a.617026859756341"><ion-icon name="logo-facebook"></ion-icon></a>
+        <a href="https://www.bing.com/ck/a?!&&p=f45c4925d8761d2b6e4b5806163d02c6cbfba4e437cfe772aa2835b8dc7bd91fJmltdHM9MTc2NjUzNDQwMA&ptn=3&ver=2&hsh=4&fclid=00b33819-59f5-6262-0f62-2e7e589763b5&psq=hotel+rajratna+restaurant+instagram+page&u=a1aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS9ob3RlbHJhanJhdG5hXy8"><ion-icon name="logo-instagram"></ion-icon></a>
+        <a href="https://www.bing.com/ck/a?!&&p=d58fa8c654ad4f86c000b2fc7b8e2931131fc25dea5e2e9dff6a0ad1e33d8e7fJmltdHM9MTc2NjUzNDQwMA&ptn=3&ver=2&hsh=4&fclid=00b33819-59f5-6262-0f62-2e7e589763b5&psq=hotel+rajratna+restaurant+twitter+&u=a1aHR0cHM6Ly9yZXN0YXVyYW50LWd1cnUuaW4vSG90ZWwtUmFqcmF0bmEtUHVuZQ"><ion-icon name="logo-twitter"></ion-icon></a>
+        <a href="https://www.bing.com/ck/a?!&&p=a719145ebe6f57976de99d19a1870e85a1c7af0d0652260e2c421ced7207d660JmltdHM9MTc2NjUzNDQwMA&ptn=3&ver=2&hsh=4&fclid=00b33819-59f5-6262-0f62-2e7e589763b5&psq=hotel+rajratna+google&u=a1aHR0cHM6Ly93d3cubWFrZW15dHJpcC5jb20vaG90ZWxzL2hvdGVsX3JhanJhdG5hX2V4ZWN1dGl2ZS1kZXRhaWxzLXBhcm5lci5odG1sP21zb2NraWQ9MDBiMzM4MTk1OWY1NjI2MjBmNjIyZTdlNTg5NzYzYjU"><ion-icon name="logo-google"></ion-icon></a>
+        <a href="https://www.bing.com/ck/a?!&&p=289066b1a5a02b4f3ead4b86da0b6342bead9c59ca5f17a17f6998ef844f8f0fJmltdHM9MTc2NjUzNDQwMA&ptn=3&ver=2&hsh=4&fclid=00b33819-59f5-6262-0f62-2e7e589763b5&psq=hotel+rajratna+skype&u=a1aHR0cHM6Ly93d3cuZmFiaG90ZWxzLmNvbS9ob3RlbHMtaW4tYWhtZWRhYmFkL2ZhYmhvdGVsLXJhai1yYXRuYS1pLmh0bWw"><ion-icon name="logo-skype"></ion-icon></a>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+  
+</body>
+</html>
