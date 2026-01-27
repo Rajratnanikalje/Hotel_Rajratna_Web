@@ -49,11 +49,13 @@
     }
 
 .content{
-    width: 1200px;
-    height: auto;
-    margin: auto;
-    color: white;
-    position: relative;
+  width:100%;
+  max-width:1200px;
+  height:auto;
+  margin:auto;
+  padding:0 15px;
+  color:white;
+  position:relative;
 }
 
 .content .par{
@@ -207,6 +209,96 @@
 .icons ion-icon:hover{
     color: orangered;
 } 
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+
+  .navbar{
+    flex-direction: column;
+    height: auto;
+    padding: 15px;
+    gap: 10px;
+  }
+
+  .menu ul{
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .search{
+    width: 100%;
+    justify-content: center;
+  }
+
+  .content h1{
+    font-size: 40px;
+    margin-top: 40px;
+  }
+
+  .form{
+    position: static;
+    margin: 40px auto;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .menu ul li{
+    margin: 10px;
+  }
+
+  .content h1{
+    font-size: 32px;
+    text-align: center;
+    padding-left: 0;
+  }
+
+  .content .par{
+    text-align: center;
+    padding-left: 0;
+  }
+
+  .cn{
+    display: block;
+    margin: 20px auto;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .logo{
+    font-size: 24px;
+  }
+
+  .content span{
+    font-size: 36px;
+  }
+
+  .content h1{
+    font-size: 26px;
+  }
+
+  .form{
+    width: 90%;
+    padding: 20px;
+  }
+
+  .form h2,
+  .form input,
+  .btnn{
+    width: 100%;
+  }
+
+  .srch{
+    width: 140px;
+  }
+
+  .btn{
+    width: 80px;
+  }
+}
+
  </style>
 </head>
 <body>
