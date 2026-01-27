@@ -299,12 +299,52 @@
   }
 }
 
+/* ===== HAMBURGER MENU ===== */
+
+.hamburger{
+  display:none;
+  font-size:28px;
+  cursor:pointer;
+  color:white;
+}
+
+@media (max-width:768px){
+
+  .hamburger{
+    display:block;
+  }
+
+  .menu{
+    display:none;
+    width:100%;
+  }
+
+  .menu ul{
+    flex-direction:column;
+    background:rgba(0,0,0,0.8);
+    padding:15px 0;
+    margin-top:10px;
+  }
+
+  .menu ul li{
+    text-align:center;
+    margin:10px 0;
+  }
+
+  .menu.active{
+    display:block;
+  }
+}
+
+
  </style>
 </head>
 <body>
   <div class="main">
     <div class="navbar">
       <div class="logo">RAJRATNA</div>
+      <div class="hamburger" onclick="toggleMenu()">☰</div>
+
       <div class="menu">
         <ul>
           <li><a href="#">HOME</a></li>
@@ -359,6 +399,13 @@
   </div>
 
   <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+
+  <script>
+function toggleMenu(){
+  document.querySelector('.menu').classList.toggle('active');
+}
+</script>
+
   
 </body>
 </html>
