@@ -9,9 +9,7 @@
 <body>
   <div class="main">
     <div class="navbar">
-      <div class="logo">RAJRATNA</div>
-      <div class="hamburger" onclick="toggleMenu()">☰</div>
-
+      <div class="logo">RAJRATNA</div>     <div class="hamburger" onclick="toggleMenu()">☰</div>
       <div class="menu">
         <ul>
           <li><a href="#">HOME</a></li>
@@ -20,8 +18,7 @@
           <li><a href="#">DESIGN</a></li>
           <li><a href="#">CONTACT</a></li>
         </ul>
-      </div>
-      <!-- ✅ Search form -->
+    </div>
       <div class="search">
         <form action="search.html" method="GET">
           <input class="srch" type="text" name="query" placeholder="Type to search">
@@ -29,50 +26,141 @@
         </form>
       </div>
     </div>
-
-    <div class="content">
-
+ <div class="content">
         <br><h1><span>Well-Come <br> to <br> HOTEL RAJRATNA <br>EXECUTIVE</span></h1>
         <p class="par">Step inside, and let your journey sparkle,<br>with warmth, elegance, and timeless memories.</p>
-        <button class="cn"><a href="https://www.bing.com/aclk?ld=e8NnA_ZgLJ7rWfZxJDyH__2TVUCUwJOQMBUeukcMoVzif_FoSL6dMou1RbH4YGL5IRdPlI6Ezz1oFniDsBn4Dn1gGUM48JdU2X4CboKTmqbNBNX4OU78mFJMfMUR5EcHjo8ZV_gcN2G7__8YwQPTySgdyciCv5EJHSIfaR-lR3GcJA_UMf150Yszzfff0DOLHSFrBVxGgBuLYg4OKv6cLAKBI-OEI&u=aHR0cHMlM2ElMmYlMmZ3d3cuYm9va2luZy5jb20lMmZob3RlbCUyZmVzJTJmZXVyb3N0YXJzLWV4ZWN1dGl2ZS5lbi5odG1sJTNmYWlkJTNkMjI3NjM3NyUyNnBhZ2VuYW1lJTNkZXVyb3N0YXJzLWV4ZWN1dGl2ZSUyNmxhYmVsJTNkbXNuLW1rNjBMcHNaR3BWeWdNc3o4dnN3RUEtODA4MTQyNDE0NDIzNjclM2F0aWt3ZC04MDgxNDQ5MTQyNDQwMSUzYWxvYy05MCUzYW5lbyUzYW10YiUzYWxwMTQzOTQ0JTNhZGVjJTNhcXNob3RlbCUyNTIwcmFqcmF0bmElMjUyMGV4ZWN1dGl2ZSUyNnV0bV9jYW1wYWlnbiUzZEhvdGVsJTI1MjAtJTI1MjBTcGFpbiUyNnV0bV9tZWRpdW0lM2RjcGMlMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV90ZXJtJTNkbWs2MExwc1pHcFZ5Z01zejh2c3dFQSUyNm1zY2xraWQlM2RmNjgzMmEwNWRmNzAxMDlkNzQ0NjQzMDE4NDlmN2Y4Yw&rlid=f6832a05df70109d74464301849f7f8c">JOIN US</a></button>
-
+        <button class="cn"><a href="#">JOIN US</a></button>
     </div>
 
-    <!-- ✅ Login form -->
-     
-    <div class="form">
-
-      <h2>Login Here</h2>
-
-      <form action="login.html" method="POST">
-        <input type="email" name="email" placeholder="Enter Email Here" required>
-        <input type="password" name="password" placeholder="Enter Password Here" required>
+    <!-- Login / Signup Form -->
+    <div class="form" id="authForm">
+      <h2 id="formTitle">Login Here</h2>
+      <form id="loginForm">
+        <input type="text" id="name" placeholder="Enter Name (Signup only)">
+        <input type="email" id="email" placeholder="Enter Email Here" required>
+        <input type="password" id="password" placeholder="Enter Password Here" required>
+        <input type="password" id="confirmPassword" placeholder="Confirm Password (Signup only)">
         <button class="btnn" type="submit">Login</button>
       </form>
-      
-      <p class="link">Don't have an account?<br>
-      <a href="#">Sign up </a> here</a></p>
+      <p class="link" id="formSwitch">Don't have an account?<br><a href="#">Sign up </a> here</p>
       <p class="liw">Log in with</p>
-     
-      <div class="icons">
-        <a href="https://www.facebook.com/photo/?fbid=617026876423006&set=a.617026859756341"><ion-icon name="logo-facebook"></ion-icon></a>
-        <a href="https://www.bing.com/ck/a?!&&p=f45c4925d8761d2b6e4b5806163d02c6cbfba4e437cfe772aa2835b8dc7bd91fJmltdHM9MTc2NjUzNDQwMA&ptn=3&ver=2&hsh=4&fclid=00b33819-59f5-6262-0f62-2e7e589763b5&psq=hotel+rajratna+restaurant+instagram+page&u=a1aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS9ob3RlbHJhanJhdG5hXy8"><ion-icon name="logo-instagram"></ion-icon></a>
-        <a href="https://www.bing.com/ck/a?!&&p=d58fa8c654ad4f86c000b2fc7b8e2931131fc25dea5e2e9dff6a0ad1e33d8e7fJmltdHM9MTc2NjUzNDQwMA&ptn=3&ver=2&hsh=4&fclid=00b33819-59f5-6262-0f62-2e7e589763b5&psq=hotel+rajratna+restaurant+twitter+&u=a1aHR0cHM6Ly9yZXN0YXVyYW50LWd1cnUuaW4vSG90ZWwtUmFqcmF0bmEtUHVuZQ"><ion-icon name="logo-twitter"></ion-icon></a>
-        <a href="https://www.bing.com/ck/a?!&&p=a719145ebe6f57976de99d19a1870e85a1c7af0d0652260e2c421ced7207d660JmltdHM9MTc2NjUzNDQwMA&ptn=3&ver=2&hsh=4&fclid=00b33819-59f5-6262-0f62-2e7e589763b5&psq=hotel+rajratna+google&u=a1aHR0cHM6Ly93d3cubWFrZW15dHJpcC5jb20vaG90ZWxzL2hvdGVsX3JhanJhdG5hX2V4ZWN1dGl2ZS1kZXRhaWxzLXBhcm5lci5odG1sP21zb2NraWQ9MDBiMzM4MTk1OWY1NjI2MjBmNjIyZTdlNTg5NzYzYjU"><ion-icon name="logo-google"></ion-icon></a>
-        <a href="https://www.bing.com/ck/a?!&&p=289066b1a5a02b4f3ead4b86da0b6342bead9c59ca5f17a17f6998ef844f8f0fJmltdHM9MTc2NjUzNDQwMA&ptn=3&ver=2&hsh=4&fclid=00b33819-59f5-6262-0f62-2e7e589763b5&psq=hotel+rajratna+skype&u=a1aHR0cHM6Ly93d3cuZmFiaG90ZWxzLmNvbS9ob3RlbHMtaW4tYWhtZWRhYmFkL2ZhYmhvdGVsLXJhai1yYXRuYS1pLmh0bWw"><ion-icon name="logo-skype"></ion-icon></a>
+            <div class="icons">
+        <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+        <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+        <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+        <a href="#"><ion-icon name="logo-google"></ion-icon></a>
+        <a href="#"><ion-icon name="logo-skype"></ion-icon></a>
       </div>
-
     </div>
+
+    <!-- Dashboard -->
+    <div class="dashboard" id="dashboard">
+      <h2>Welcome, <span id="usernameDisplay"></span>!</h2>
+      <button class="btnn" onclick="logout()">Logout</button>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast"></div>
   </div>
 
-  <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
-
+ <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
   <script>
-function toggleMenu(){
-  document.querySelector('.menu').classList.toggle('active');
-}
-</script>
+    function toggleMenu(){ document.querySelector('.menu').classList.toggle('active'); }
+    function showToast(msg){ const toast = document.getElementById('toast'); toast.innerText = msg; toast.style.display='block'; setTimeout(()=>{toast.style.display='none';},2500); }
 
-  
+    const formTitle = document.getElementById('formTitle');
+    const formSwitch = document.getElementById('formSwitch');
+    const loginForm = document.getElementById('loginForm');
+    const authForm = document.getElementById('authForm');
+    const dashboard = document.getElementById('dashboard');
+    const usernameDisplay = document.getElementById('usernameDisplay');
+    const nameInput = document.getElementById('name');
+    const emailInput = document.getElementById('email');
+    const passwordInput = document.getElementById('password');
+    const confirmInput = document.getElementById('confirmPassword');
+
+    let isLogin = true;
+
+    // Toggle Login / Signup
+    formSwitch.addEventListener('click', e=>{
+      e.preventDefault();
+      isLogin = !isLogin;
+      if(isLogin){
+        formTitle.innerText="Login Here";
+        loginForm.querySelector('button').innerText="Login";
+        formSwitch.innerHTML=`Don't have an account?<br><a href="#">Sign up </a> here`;
+        nameInput.style.display='none';
+        confirmInput.style.display='none';
+      }else{
+        formTitle.innerText="Sign Up Here";
+        loginForm.querySelector('button').innerText="Sign Up";
+        formSwitch.innerHTML=`Already have an account?<br><a href="#">Login here</a>`;
+        nameInput.style.display='block';
+        confirmInput.style.display='block';
+      }
+      emailInput.value=''; passwordInput.value=''; confirmInput.value=''; nameInput.value='';
+    });
+
+    // Login / Signup Handling
+    loginForm.addEventListener('submit', e=>{
+      e.preventDefault();
+      let users = JSON.parse(localStorage.getItem('users')||'[]');
+      const email = emailInput.value.trim();
+      const password = passwordInput.value.trim();
+      const name = nameInput.value.trim();
+      const confirm = confirmInput.value.trim();
+
+      if(isLogin){
+        const user = users.find(u=>u.email===email);
+        if(!user){ showToast("Email not registered! Signup first."); return; }
+        if(user.password!==password){ showToast("Wrong password!"); return; }
+        authForm.style.display='none'; dashboard.style.display='block';
+        usernameDisplay.innerText = user.name;
+        localStorage.setItem('loggedIn', email);
+        showToast("Login successful!");
+      }else{
+        if(!name || !email || !password || !confirm){ showToast("All fields required!"); return; }
+        if(password!==confirm){ showToast("Passwords do not match!"); return; }
+        if(users.find(u=>u.email===email)){ showToast("Email already registered!"); return; }
+
+        users.push({name,email,password});
+        localStorage.setItem('users', JSON.stringify(users));
+        showToast("Signup successful! Logging you in...");
+
+        // Direct login after signup
+        isLogin = true;
+        formTitle.innerText = "Login Here";
+        loginForm.querySelector('button').innerText = "Login";
+        formSwitch.innerHTML=`Don't have an account?<br><a href="#">Sign up </a> here`;
+        nameInput.style.display='none';
+        confirmInput.style.display='none';
+
+        emailInput.value = email;
+        passwordInput.value = password;
+
+        // Auto-submit login
+        loginForm.dispatchEvent(new Event('submit', {cancelable:true, bubbles:true}));
+      }
+    });
+
+    function logout(){
+      dashboard.style.display='none';
+      authForm.style.display='block';
+      emailInput.value=''; passwordInput.value=''; nameInput.value=''; confirmInput.value='';
+      localStorage.removeItem('loggedIn');
+    }
+
+    window.onload = ()=>{
+      const loggedIn = localStorage.getItem('loggedIn');
+      if(loggedIn){
+        authForm.style.display='none'; dashboard.style.display='block';
+        const users = JSON.parse(localStorage.getItem('users')||'[]');
+        const user = users.find(u=>u.email===loggedIn);
+        if(user) usernameDisplay.innerText=user.name;
+      }
+      nameInput.style.display='none';
+      confirmInput.style.display='none';
+    }
+  </script>
 </body>
 </html>
