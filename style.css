@@ -1,4 +1,4 @@
- * {
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -304,4 +304,128 @@ body {
 .dashboard h2 {
     text-align: center;
     color: orangered;
+}
+
+
+/* ============================= */
+/* 💻 LAPTOP / DESKTOP (Default) */
+/* ============================= */
+.form,
+.dashboard {
+    left: 70%;
+    top: 220px;
+    transform: translateX(-50%);
+}
+
+/* ============================= */
+/* 📱 TABLET SCREEN (768px–992px) */
+/* ============================= */
+@media (max-width: 992px) {
+
+    .navbar {
+        padding: 0 20px;
+    }
+
+    .search {
+        display: none;
+    }
+
+    .content h1 {
+        font-size: 38px;
+        margin-top: 12%;
+    }
+
+    .content span {
+        font-size: 45px;
+    }
+
+    .form,
+    .dashboard {
+        width: 360px;
+        left: 50%;
+        top: 350px;
+        transform: translateX(-50%);
+    }
+}
+
+/* ============================= */
+/* 📱 MOBILE SCREEN (<768px) */
+/* ============================= */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 10px 15px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .menu {
+        width: 100%;
+    }
+
+    .content {
+        text-align: center;
+        padding: 10px;
+    }
+
+    .content h1 {
+        font-size: 26px;
+        margin-top: 20px;
+        padding-left: 0;
+    }
+
+    .content span {
+        font-size: 32px;
+    }
+
+    .content .par {
+        padding-left: 0;
+        font-size: 14px;
+        line-height: 24px;
+    }
+
+    .cn {
+        margin: 15px auto;
+        display: block;
+    }
+
+    .form,
+    .dashboard {
+        width: 92%;
+        top: 420px;
+        left: 50%;
+        transform: translateX(-50%);
+        padding: 20px;
+    }
+
+    .form h2 {
+        font-size: 18px;
+    }
+
+    .btnn {
+        font-size: 16px;
+    }
+}
+
+/* ============================= */
+/* 📱 SMALL MOBILE (<400px) */
+/* ============================= */
+@media (max-width: 400px) {
+
+    .content h1 {
+        font-size: 22px;
+    }
+
+    .content span {
+        font-size: 28px;
+    }
+
+    .form,
+    .dashboard {
+        top: 450px;
+    }
 }
